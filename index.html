@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ÉLAN — салон красоты</title>
+<style>
+:root{--ink:#292522;--muted:#77706b;--cream:#f7f3ee;--rose:#c58d83;--line:#e7ded6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,sans-serif}
+.wrap{width:min(1120px,calc(100% - 40px));margin:auto}a{color:inherit;text-decoration:none}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.logo{font:27px Georgia;letter-spacing:5px}.logo span{color:var(--rose)}nav{display:flex;gap:28px;font-size:13px;color:#625b56}
+.btn{display:inline-flex;justify-content:center;align-items:center;background:var(--ink);color:white;padding:15px 23px;border:0;border-radius:2px;font-size:12px;letter-spacing:1px;cursor:pointer}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;padding:55px 0;min-height:560px}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--rose);font-weight:bold}
+h1,h2,h3{font-family:Georgia,serif;font-weight:400}h1{font-size:clamp(48px,6vw,76px);line-height:1.04;margin:20px 0}
+.hero p,.about p,.booking-copy p{color:var(--muted);line-height:1.8;font-size:15px;max-width:450px}
+.hero-art{height:455px;position:relative;overflow:hidden;background:linear-gradient(145deg,#d9c4b8,#a98072 55%,#5f4b43)}
+.hero-art:before{content:"";position:absolute;width:58%;height:88%;left:21%;bottom:-8%;border-radius:48% 48% 5% 5%;background:linear-gradient(110deg,#e7d8ca,#b28d7e 55%,#6e5149)}
+.hero-art:after{content:"";position:absolute;width:36%;height:44%;left:32%;top:12%;border-radius:48%;background:linear-gradient(100deg,#d8b7a2,#f0d7c5 45%,#a97968)}
+.art-note{position:absolute;bottom:18px;left:18px;background:#fffe;padding:12px 15px;font:italic 14px Georgia}
+section{padding:76px 0}.section-head{text-align:center;margin-bottom:38px}.section-head h2{font-size:43px;margin:12px}.section-head p{color:var(--muted);font-size:14px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:white;padding:28px 25px;border:1px solid var(--line);min-height:190px}
+.num{color:var(--rose);font:italic 17px Georgia}.service h3{font-size:25px;margin:18px 0 9px}.service p{color:var(--muted);font-size:13px;line-height:1.6}.price{margin-top:17px;font-size:13px;font-weight:bold}
+.booking{background:#eee5dd}.booking-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:start}.booking-copy h2{font-size:48px;line-height:1.08;margin:15px 0}
+.booking-card{background:white;padding:34px;box-shadow:0 15px 45px #59483c12}label{display:block;font-size:12px;margin:0 0 8px;color:#655d57}
+input,select{width:100%;padding:14px 13px;border:1px solid var(--line);background:white;font:14px Arial;color:var(--ink);margin-bottom:19px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.booking-card .btn{width:100%;padding:17px}
+.small{font-size:11px;color:var(--muted);line-height:1.5;margin:13px 0 0}#notice{display:none;margin-top:16px;padding:14px;background:#edf3eb;color:#34513a;font-size:13px;line-height:1.5}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.about-art{height:340px;background:linear-gradient(135deg,#d8c3b4,#9c7567);position:relative;overflow:hidden}.about-art:before{content:"";position:absolute;inset:40px 23% -40px;background:#f0e2d5;border-radius:48% 48% 0 0}
+.about h2{font-size:43px;margin:14px 0}footer{background:#292522;color:#f8f2ec;padding:38px 0}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-row p{font-size:12px;color:#c8bdb5;line-height:1.7}.footer-logo{font:26px Georgia;letter-spacing:4px}
+@media(max-width:760px){nav{display:none}.hero,.booking-grid,.about{grid-template-columns:1fr}.hero{gap:25px;padding-top:38px}.hero-art{height:330px}.services{grid-template-columns:1fr}.booking-grid{gap:25px}.booking-card{padding:23px}.form-row{grid-template-columns:1fr}.about-art{height:250px}section{padding:55px 0}.footer-row{align-items:flex-start;flex-direction:column}}
+</style></head>
+<body>
+<header class="wrap"><a class="logo" href="#">ÉLAN<span>.</span></a><nav><a href="#services">Услуги</a><a href="#about">О салоне</a><a href="#booking">Запись</a><a href="#contacts">Контакты</a></nav><a class="btn" href="#booking">Записаться</a></header>
+<main>
+<div class="wrap hero"><div><div class="eyebrow">Салон красоты · Улан-Удэ</div><h1>Время<br>для себя.</h1><p>Место, где забота о себе становится приятным ритуалом. Подчеркнём вашу естественную красоту и поможем почувствовать себя особенной.</p><a class="btn" href="#services">Выбрать услугу</a></div><div class="hero-art" role="img" aria-label="Иллюстрация в тёплых оттенках"><div class="art-note">Красота начинается с заботы</div></div></div>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">Наши направления</div><h2>Услуги и цены</h2><p>Выберите то, что подходит именно вам</p></div><div class="services">
+<article class="service"><div class="num">01 / Волосы</div><h3>Стрижка и укладка</h3><p>Обновление образа, бережный уход и укладка для любого случая.</p><div class="price">от 1 500 ₽</div></article>
+<article class="service"><div class="num">02 / Ногти</div><h3>Маникюр</h3><p>Аккуратная обработка, покрытие и дизайн с вниманием к деталям.</p><div class="price">от 1 800 ₽</div></article>
+<article class="service"><div class="num">03 / Брови</div><h3>Оформление бровей</h3><p>Коррекция формы и окрашивание с учётом ваших особенностей.</p><div class="price">от 900 ₽</div></article>
+</div></div></section>
+<section class="booking" id="booking"><div class="wrap booking-grid"><div class="booking-copy"><div class="eyebrow">Онлайн-запись</div><h2>Запланируйте время для себя</h2><p>Оставьте заявку — администратор свяжется с вами, уточнит удобное время и подтвердит запись.</p><p><strong>Ежедневно</strong><br>10:00–20:00</p></div>
+<form class="booking-card" id="bookingForm"><div class="form-row"><div><label for="name">Ваше имя</label><input id="name" placeholder="Например, Анна" required></div><div><label for="phone">Телефон</label><input id="phone" type="tel" placeholder="+7 (___) ___-__-__" required></div></div>
+<label for="service">Выберите услугу</label><select id="service" required><option value="">Выберите услугу</option><option>Стрижка и укладка</option><option>Маникюр</option><option>Оформление бровей</option></select>
+<div class="form-row"><div><label for="date">Желаемая дата</label><input id="date" type="date" required></div><div><label for="time">Удобное время</label><select id="time" required><option value="">Выберите время</option><option>10:00–12:00</option><option>12:00–14:00</option><option>14:00–16:00</option><option>16:00–18:00</option><option>18:00–20:00</option></select></div></div>
+<button class="btn" type="submit">Отправить заявку</button><div id="notice" role="status"></div><p class="small">Демонстрационная форма: заявка пока не отправляется администратору. Для реальной записи нужно подключить почту, мессенджер или систему учёта клиентов.</p></form></div></section>
+<section id="about"><div class="wrap about"><div class="about-art" role="img" aria-label="Декоративная иллюстрация салона"></div><div><div class="eyebrow">ÉLAN — о нас</div><h2>Внимание к каждой детали</h2><p>Мы верим, что хороший сервис — это не только результат, но и атмосфера. Спокойный интерьер, внимательные мастера и индивидуальный подход помогают сделать каждый визит приятным.</p><p>Здесь можно разместить реальные фотографии салона, информацию о мастерах и отзывы клиентов — так сайт станет настоящей витриной вашего бизнеса.</p></div></div></section>
+</main><footer id="contacts"><div class="wrap footer-row"><div><div class="footer-logo">ÉLAN.</div><p>Салон красоты<br>Улан-Удэ, укажите ваш адрес</p></div><p>Телефон: +7 (___) ___-__-__<br>Ежедневно · 10:00–20:00<br>ВКонтакте · Телеграм</p><a class="btn" href="#booking">Записаться</a></div></footer>
+<script>
+const d=document.getElementById('date'),now=new Date();d.min=new Date(now-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
+document.getElementById('bookingForm').addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('name').value.trim(),s=document.getElementById('service').value,dt=d.value,t=document.getElementById('time').value;const x=document.getElementById('notice');x.style.display='block';x.textContent=`Спасибо, ${n}! Вы выбрали услугу «${s}» на ${dt}, время ${t}. Это демонстрация — для получения реальных заявок форму нужно подключить.`;});
+</script></body></html>
